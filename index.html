@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Key Value Viewer</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Key Value Viewer</h1>
+
+    <!-- Big text field that logs pressed keys -->
+    <div>
+      <textarea
+        id="output"
+        readonly
+        aria-label="Pressed keys output"
+        placeholder="Press keys — they will appear here..."
+      ></textarea>
+    </div>
+
+    <!-- Five indicator fields -->
+    <div class="status-row" id="indicators">
+      <div class="flag" id="alt">Alt: OFF</div>
+      <div class="flag" id="ctrl">Ctrl: OFF</div>
+      <div class="flag" id="shift">Shift: OFF</div>
+      <div class="flag" id="meta">Meta: OFF</div>
+      <div class="flag" id="caps">CapsLock: OFF</div>
+    </div>
+
+    <div class="meta-info" id="lastInfo" aria-live="polite">Last: —</div>
+    <div class="hint">
+      Focus this window and press keys. The large field logs the key values
+      (e.key). Modifier and CapsLock indicators update live.
+    </div>
+
+    <script type="module" defer src="./js/main.js"></script>
+  </body>
+</html>
